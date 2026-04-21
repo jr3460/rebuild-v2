@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ride2Ride Dispatch</string>
+    <string name="accessibility_service_label">Scout Accessibility Service</string>
+    <string name="accessibility_service_description">Monitors Uber and Lyft to provide real-time financial auditing and data extraction for the Ride2Ride System.</string>
+</resources>
