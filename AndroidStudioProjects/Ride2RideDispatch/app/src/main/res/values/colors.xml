@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pure_black">#FF000000</color>
+    <color name="pure_white">#FFFFFFFF</color>
+    <color name="traffic_green">#FF00FF00</color>
+    <color name="traffic_red">#FFFF0000</color>
+    <color name="high_contrast_gray">#FF222222</color>
+
+    <color name="app_background">@color/pure_black</color>
+    <color name="app_on_background">@color/pure_white</color>
+    <color name="app_surface">@color/high_contrast_gray</color>
+    <color name="app_primary">@color/traffic_green</color>
+    <color name="app_error">@color/traffic_red</color>
+</resources>

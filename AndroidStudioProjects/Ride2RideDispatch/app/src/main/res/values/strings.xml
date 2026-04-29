@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ride2Ride Dispatch</string>
+    <string name="accessibility_description">Ride2Ride Dispatch requires this service to monitor dispatch events and read screen data for automation.</string>
+</resources>
